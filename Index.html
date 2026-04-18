@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Classes in JavaScript</title>
+</head>
+<body>
+    <h1>Class Inheritance</h1>
+<p id="details"></p>
+<script>
+class Car {
+    constructor(brand) {
+    this.carname = brand;
+    }
+    present() {
+    return 'I have a ' + this.carname;
+    }
+}
+
+class Model extends Car {
+    constructor(brand, mod) {
+    super(brand);
+    this.model = mod;
+    }
+
+    show() {
+    return this.present() + ', it is created by  ' + this.model;
+    }
+}
+
+let myCar = new Model("Ford Mustang", "Ford Motor Company");
+document.getElementById("details").innerHTML = myCar.show();
+</script>
+<br><br><br><br>
+<H1>Classes in JavaScript</H1>
+    <p id="s1"></p>
+    <p id="s2"></p>
+    <Script>
+      class Student {
+           constructor( name, year) {
+            this.name = name;
+            this.year = year;
+           }
+           
+           age() {
+            let date = new Date();
+            return date.getFullYear() - this.year;
+           }
+      }
+
+        const s1 = new Student("Shaurya", 2014);
+        document.getElementById("s1").innerHTML = 
+        "His name is " + s1.name + "He was born on " + s1.year + ". He is " + s1.age() + " years old.";
+
+        const s2 = new Student("Vansh", 2013);
+        document.getElementById("s2").innerHTML =
+        "His name is " + s2.name + "He was born on " + s2.year + ". He is " + s2.age() + " years old.";
+    </Script>
+</body>
+</html>
